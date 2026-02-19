@@ -1,0 +1,44 @@
+{
+  "players": {
+    "og0rx": {
+      "id": "og0rx",
+      "name": "ADI576",
+      "fullName": "Aditya Banerjee",
+      "email": "aditya.banerjee12705@gmail.com",
+      "linkedin": "",
+      "avatar": "🚀",
+      "score": 100,
+      "completedMissions": [
+        1
+      ]
+    }
+  },
+  "currentMissionId": 1,
+  "missions": [
+    {
+      "id": 1,
+      "title": "AWS Logo Hunt",
+      "description": "Find the AWS logo (on a screen, sticker, or swag) and take a photo of it!",
+      "verificationPrompt": "A photo containing the AWS logo.",
+      "requiredGesture": "AWS Logo",
+      "points": 100
+    },
+    {
+      "id": 2,
+      "title": "Networking Master",
+      "description": "Take a photo with a speaker or organizer.",
+      "verificationPrompt": "A photo of at least two people, looking like a conference setting.",
+      "requiredGesture": "High Five ✋",
+      "points": 200
+    },
+    {
+      "id": 3,
+      "title": "Laptop Warrior",
+      "description": "Take a photo of your laptop with code on the screen.",
+      "verificationPrompt": "A laptop screen showing code editor.",
+      "requiredGesture": "Thumbs Up 👍",
+      "points": 150
+    }
+  ],
+  "isActive": false
+}
